@@ -20,8 +20,6 @@ An iterative embedded robotics project built around an **ESP32 Dev Module** and 
 ## Media & Demo
 * **[V1 Demo Video](media/v1/demo.mp4)** – Initial BLE (`DabbleESP32`) prototype testing.
 * **[V2 Demo Video](media/v2/demo.mp4)** – Zero-lag Wi-Fi web joystick, instant launch response, and 360° skid turns.
-* ![V1 Wiring](media/v1/wiring.jpg)
-* ![V2 Wiring](media/v2/wiring.jpg)
 
 ## Iterative Engineering Log (V1 → V2 → V3)
 * **V1 (BLE Prototype):** Built initial 4WD Foamex chassis using `DabbleESP32`. Identified ~1s Bluetooth packet-queuing lag on iOS and diagnosed single-channel H-bridge faults via 3.3V rail isolation testing.
